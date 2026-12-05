@@ -81,7 +81,7 @@ Through this project, I practised:
 ## 👩‍💻 Author
 
 **Vidya Gobbaragumpi**
-https://github.com/vidyagobbaragumpi1-dev/Syntecxhub_TodoList
+https://vidyagobbaragumpi1-dev.github.io/Syntecxhub_TodoList/
 Frontend Development Internship — Syntecxhub
 
 ## 📄 License
